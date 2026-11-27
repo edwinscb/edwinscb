@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-labelledby="title description">
+  <title id="title">Edwin Santiago Castro Buitrago</title>
+  <desc id="description">Ingeniero de software. Full stack y AWS.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#171124"/>
+      <stop offset="1" stop-color="#2b1940"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#c4a4ff"/>
+      <stop offset="1" stop-color="#75e0d5"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0v26" fill="none" stroke="#a586cf" stroke-opacity=".15"/>
+    </pattern>
+    <clipPath id="corners"><rect width="900" height="210" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#corners)">
+    <rect width="900" height="210" fill="url(#background)"/>
+    <path d="M645 0h255v210H522Z" fill="url(#grid)"/>
+    <path d="m666 0-128 210m166-210L576 210" stroke="#9d7cc6" stroke-opacity=".28" stroke-width="2"/>
+    <rect x="38" y="33" width="83" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="38" y="95" fill="#fff" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="42" font-weight="750">Edwin Santiago Castro Buitrago</text>
+    <text x="39" y="143" fill="#ede2ff" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="28" font-weight="650">Ingeniero de software</text>
+    <text x="39" y="178" fill="#cdb5f2" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="21">Full stack y AWS</text>
+    <path d="m749 129-23 20 23 20m78-40 23 20-23 20m-24-55-28 68" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

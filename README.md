@@ -1,13 +1,33 @@
-# Edwin Santiago Castro Buitrago
+![Edwin Santiago Castro Buitrago · Ingeniero de software · Full stack y AWS](./assets/profile-banner.svg)
 
-**Ingeniero de software · Full stack y AWS**
+[**Portafolio**](https://portafolioedwincastro.vercel.app/) · [**CV en español**](https://portafolioedwincastro.vercel.app/cv/Edwin-Castro-CV-2026-ES.pdf) · [**CV in English**](https://portafolioedwincastro.vercel.app/cv/Edwin-Castro-CV-2026-EN.pdf) · [**LinkedIn**](https://www.linkedin.com/in/edwin-castro-584b78190/)
 
-Desarrollo aplicaciones empresariales en Sumimas con .NET, C#, React y SQL Server. Integro APIs y mantengo infraestructura con AWS CDK. Mi experiencia previa en Softtek incluye monitoreo de sistemas críticos con Splunk y Dynatrace.
+Desarrollo aplicaciones empresariales en **Sumimas** con .NET, C#, React y SQL Server. Integro APIs y mantengo infraestructura con AWS CDK. En **Softtek** trabajé en observabilidad de sistemas críticos con Splunk y Dynatrace.
 
-[Portafolio](https://portafolioedwincastro.vercel.app/) · [CV en español](https://portafolioedwincastro.vercel.app/cv/Edwin-Castro-CV-2026-ES.pdf) · [CV in English](https://portafolioedwincastro.vercel.app/cv/Edwin-Castro-CV-2026-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/edwin-castro-584b78190/)
+## Tecnologías
+
+<p>
+  <img src="./assets/stack/dotnet.svg" alt="C# y .NET" height="28">
+  <img src="./assets/stack/react.svg" alt="React" height="28">
+  <img src="./assets/stack/typescript.svg" alt="TypeScript" height="28">
+  <img src="./assets/stack/sql-server.svg" alt="SQL Server" height="28">
+  <img src="./assets/stack/aws-cdk.svg" alt="AWS CDK" height="28">
+  <img src="./assets/stack/docker.svg" alt="Docker" height="28">
+  <img src="./assets/stack/python.svg" alt="Python" height="28">
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI" height="28">
+  <img src="./assets/stack/pytorch.svg" alt="PyTorch" height="28">
+</p>
 
 ## Proyectos seleccionados
 
-- **VolleyIA** · Procesa videos de voleibol para detectar y seguir el balón con React, FastAPI, YOLO y OpenCV. [Ver comparación en la demo](https://volleyball-tracking.vercel.app/#demo)
-- **OCR de recibos** · Convierte imágenes en texto mediante una interfaz React y TypeScript y una API FastAPI con Tesseract. [Ver código](https://github.com/edwinscb/ocr_receipt) · [Probar demo](https://ocr-edwincastro.vercel.app/)
-- **RagProductBot** · Prototipo backend para responder consultas de productos a partir de documentos, con Python, FAISS y Docker. [Ver código](https://github.com/edwinscb/RagProductBot)
+| Proyecto | Qué muestra | Enlaces |
+| --- | --- | --- |
+| **VolleyIA** | Detección y seguimiento del balón en video con React, FastAPI, YOLO y OpenCV. | [Ver comparación](https://volleyball-tracking.vercel.app/#demo) |
+| **OCR de recibos** | Extracción de texto con una interfaz React y TypeScript y una API FastAPI con Tesseract. | [Demo](https://ocr-edwincastro.vercel.app/) · [Código](https://github.com/edwinscb/ocr_receipt) |
+| **RagProductBot** | Prototipo backend de consulta sobre documentos con Python, FAISS y Docker. | [Código](https://github.com/edwinscb/RagProductBot) |
+
+## Estadísticas de GitHub
+
+[![Estadísticas de los repositorios públicos de edwinscb y distribución por lenguaje principal](./assets/github-stats.svg)](https://github.com/edwinscb?tab=repositories)
+
+El gráfico cuenta un lenguaje principal por proyecto público activo. Los datos se actualizan semanalmente con GitHub Actions.

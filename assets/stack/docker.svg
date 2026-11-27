@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="28" viewBox="0 0 73 28" role="img">
+  <title>Docker</title>
+  <rect x=".5" y=".5" width="72" height="27" rx="7" fill="#251c33" stroke="#52406b"/>
+  <circle cx="11" cy="14" r="3" fill="#95b8ff"/>
+  <text x="20" y="19" fill="#f4ebff" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="650">Docker</text>
+</svg>
