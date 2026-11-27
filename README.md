@@ -1,22 +1,39 @@
-![Edwin Santiago Castro Buitrago · Ingeniero de software · Full stack y AWS](./assets/profile-banner.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/edwinscb/edwinscb/main/assets/profile-banner-compact.svg">
+  <img src="./assets/profile-banner.svg" alt="Edwin Santiago Castro Buitrago · Ingeniero de software · Full stack y AWS">
+</picture>
 
 [**Portafolio**](https://portafolioedwincastro.vercel.app/) · [**CV en español**](https://portafolioedwincastro.vercel.app/cv/Edwin-Castro-CV-2026-ES.pdf) · [**CV in English**](https://portafolioedwincastro.vercel.app/cv/Edwin-Castro-CV-2026-EN.pdf) · [**LinkedIn**](https://www.linkedin.com/in/edwin-castro-584b78190/)
 
 Desarrollo aplicaciones empresariales en **Sumimas** con .NET, C#, React y SQL Server. Integro APIs y mantengo infraestructura con AWS CDK. En **Softtek** trabajé en observabilidad de sistemas críticos con Splunk y Dynatrace.
 
-## Tecnologías
+## Stack técnico
+
+**Full stack**
 
 <p>
-  <img src="./assets/stack/dotnet.svg" alt="C# y .NET" height="28">
-  <img src="./assets/stack/react.svg" alt="React" height="28">
-  <img src="./assets/stack/typescript.svg" alt="TypeScript" height="28">
-  <img src="./assets/stack/sql-server.svg" alt="SQL Server" height="28">
-  <img src="./assets/stack/aws-cdk.svg" alt="AWS CDK" height="28">
-  <img src="./assets/stack/docker.svg" alt="Docker" height="28">
-  <img src="./assets/stack/python.svg" alt="Python" height="28">
-  <img src="./assets/stack/fastapi.svg" alt="FastAPI" height="28">
-  <img src="./assets/stack/pytorch.svg" alt="PyTorch" height="28">
+  <img src="./assets/stack/dotnet.svg" alt="C# y .NET" height="35">
+  <img src="./assets/stack/react.svg" alt="React" height="35">
+  <img src="./assets/stack/typescript.svg" alt="TypeScript" height="35">
+  <img src="./assets/stack/sql-server.svg" alt="SQL Server" height="35">
 </p>
+
+**Nube y contenedores**
+
+<p>
+  <img src="./assets/stack/aws-cdk.svg" alt="AWS CDK" height="35">
+  <img src="./assets/stack/docker.svg" alt="Docker" height="35">
+</p>
+
+**Python e IA aplicada**
+
+<p>
+  <img src="./assets/stack/python.svg" alt="Python" height="35">
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI" height="35">
+  <img src="./assets/stack/pytorch.svg" alt="PyTorch" height="35">
+</p>
+
+<!-- Logos de Devicon (MIT). Contornos tipográficos de Space Grotesk (OFL). Licencias en assets/licenses/. -->
 
 ## Proyectos seleccionados
 
