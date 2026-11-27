@@ -5,7 +5,11 @@
 
 [**Portafolio**](https://portafolioedwincastro.vercel.app/) · [**CV en español**](https://portafolioedwincastro.vercel.app/cv/Edwin-Castro-CV-2026-ES.pdf) · [**CV in English**](https://portafolioedwincastro.vercel.app/cv/Edwin-Castro-CV-2026-EN.pdf) · [**LinkedIn**](https://www.linkedin.com/in/edwin-castro-584b78190/)
 
+Me apasiona la **ingeniería de software** y explorar cómo la ciencia de datos y la visión por computador pueden resolver problemas concretos.
+
 Desarrollo aplicaciones empresariales en **Sumimas** con .NET, C#, React y SQL Server. Integro APIs y mantengo infraestructura con AWS CDK. En **Softtek** trabajé en observabilidad de sistemas críticos con Splunk y Dynatrace.
+
+🎓 **Máster Oficial Universitario en Data Science (60 ECTS)** · Università Telematica eCampus / Euroinnova. Completé los requisitos en julio de 2026 y el título está pendiente de expedición.
 
 ## Stack técnico
 
