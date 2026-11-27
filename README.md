@@ -1,13 +1,13 @@
-# Edwin Santiago Castro
+# Edwin Santiago Castro Buitrago
 
 **Ingeniero de software · Full stack y AWS**
 
-Desarrollo aplicaciones empresariales con .NET, C#, React y SQL Server. Trabajo en integración de APIs, infraestructura con AWS CDK y despliegues. También tengo experiencia en observabilidad de aplicaciones con Splunk y Dynatrace.
+Desarrollo aplicaciones empresariales en Sumimas con .NET, C#, React y SQL Server. Integro APIs y mantengo infraestructura con AWS CDK. Mi experiencia previa en Softtek incluye monitoreo de sistemas críticos con Splunk y Dynatrace.
 
-## Proyectos personales
+[Portafolio](https://portafolioedwincastro.vercel.app/) · [CV en español](https://portafolioedwincastro.vercel.app/cv/Edwin-Castro-CV-2026-ES.pdf) · [CV in English](https://portafolioedwincastro.vercel.app/cv/Edwin-Castro-CV-2026-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/edwin-castro-584b78190/)
 
-- [VolleyIA](https://volleyball-tracking.vercel.app/) · Demo pública de detección y seguimiento del balón en videos de voleibol. React, FastAPI, Python, YOLO y OpenCV.
-- [OCR de recibos](https://github.com/edwinscb/ocr_receipt) · Aplicación React y TypeScript con una API FastAPI para extraer texto de imágenes con Tesseract.
-- [RagProductBot](https://github.com/edwinscb/RagProductBot) · Prototipo de una API de consultas de productos con recuperación semántica y Docker.
+## Proyectos seleccionados
 
-[Portafolio](https://portafolioedwincastro.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/edwin-castro-584b78190/)
+- **VolleyIA** · Procesa videos de voleibol para detectar y seguir el balón con React, FastAPI, YOLO y OpenCV. [Ver comparación en la demo](https://volleyball-tracking.vercel.app/#demo)
+- **OCR de recibos** · Convierte imágenes en texto mediante una interfaz React y TypeScript y una API FastAPI con Tesseract. [Ver código](https://github.com/edwinscb/ocr_receipt) · [Probar demo](https://ocr-edwincastro.vercel.app/)
+- **RagProductBot** · Prototipo backend para responder consultas de productos a partir de documentos, con Python, FAISS y Docker. [Ver código](https://github.com/edwinscb/RagProductBot)
