@@ -1,30 +1,13 @@
-# ¡Hola! 👋 Soy Edwin Santiago Castro  
+# Edwin Santiago Castro
 
-### **Ingeniero de Sistemas | Especialista en Python & IA**  
+**Ingeniero de software · Full stack y AWS**
 
-💻 **Tecnologías principales**:  
-- **Lenguajes**: Python 🐍 (principal), C++, JavaScript  
-- **IA/ML**: PyTorch, YOLO, TensorFlow, Scikit-learn  
-- **Monitoreo**: Splunk, Dynatrace, BMC, ServiceNow  
-- **Cloud**: Google Cloud Platform (GCP), Docker  
+Desarrollo aplicaciones empresariales con .NET, C#, React y SQL Server. Trabajo en integración de APIs, infraestructura con AWS CDK y despliegues. También tengo experiencia en observabilidad de aplicaciones con Splunk y Dynatrace.
 
-🔭 **Actualmente trabajando en**:  
-- Automatización de monitoreo de sistemas críticos.  
-- Proyectos de Visión por Computador (Computer Vision).  
+## Proyectos personales
 
-🎓 **Proyecto destacado**:  
-**[Sistema de Tracking para Voleibol](https://github.com/edwinscb/tesis)**  
-✅ Modelo en tiempo real con YOLO y PyTorch  
-✅ Desplegado en GCP  
+- [VolleyIA](https://volleyball-tracking.vercel.app/) · Demo pública de detección y seguimiento del balón en videos de voleibol. React, FastAPI, Python, YOLO y OpenCV.
+- [OCR de recibos](https://github.com/edwinscb/ocr_receipt) · Aplicación React y TypeScript con una API FastAPI para extraer texto de imágenes con Tesseract.
+- [RagProductBot](https://github.com/edwinscb/RagProductBot) · Prototipo de una API de consultas de productos con recuperación semántica y Docker.
 
-
-📫 **¡Conectemos!**  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edwin-castro-584b78190/)  
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edwinsantiagocastrobuitrago@gmail.com)  
-
----
-
-💡 **Más sobre mí**:  
-- 🏆 Certificado en **Machine Learning** (ej: Coursera, Udemy).  
-- 🌍 **Bilingüe** (Español nativo + Inglés avanzado).  
-- 🎯 Intereses: Automatización, IA aplicada al deporte, Open Source.  
+[Portafolio](https://portafolioedwincastro.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/edwin-castro-584b78190/)
