@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="263" viewBox="0 0 440 263" role="img" aria-labelledby="title description">
+  <title id="title">Estadísticas públicas de GitHub</title>
+  <desc id="description">Repositorios públicos: 8. Proyectos activos: 6. Lenguajes principales: 4. Python: 3, HTML: 1, JavaScript: 1, TypeScript: 1</desc>
+  <defs><clipPath id="bar"><rect x="16" y="187" width="408" height="9" rx="4.5"/></clipPath></defs>
+  <rect x=".5" y=".5" width="439" height="262" rx="16" fill="#181220" stroke="#503b6a"/>
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <text x="16" y="36" fill="#fff" font-size="25" font-weight="700">Actividad pública</text>
+    <g transform="translate(16 54)">
+    <rect width="130" height="92" rx="11" fill="#261c38" stroke="#503b6a"/>
+    <text x="12" y="37" fill="#e5d4ff" font-size="31" font-weight="750">8</text>
+    <text x="12" y="62" fill="#dfd3ed" font-size="15">Repositorios</text>
+    <text x="12" y="81" fill="#dfd3ed" font-size="15">públicos</text>
+  </g>
+<g transform="translate(155 54)">
+    <rect width="130" height="92" rx="11" fill="#261c38" stroke="#503b6a"/>
+    <text x="12" y="37" fill="#e5d4ff" font-size="31" font-weight="750">6</text>
+    <text x="12" y="62" fill="#dfd3ed" font-size="15">Proyectos</text>
+    <text x="12" y="81" fill="#dfd3ed" font-size="15">activos</text>
+  </g>
+<g transform="translate(294 54)">
+    <rect width="130" height="92" rx="11" fill="#261c38" stroke="#503b6a"/>
+    <text x="12" y="37" fill="#e5d4ff" font-size="31" font-weight="750">4</text>
+    <text x="12" y="62" fill="#dfd3ed" font-size="15">Lenguajes</text>
+    <text x="12" y="81" fill="#dfd3ed" font-size="15">principales</text>
+  </g>
+    <text x="16" y="173" fill="#e9dafa" font-size="17" font-weight="650">Lenguaje principal por proyecto</text>
+    <rect x="16" y="187" width="408" height="9" rx="4.5" fill="#3a2e48"/>
+    <g clip-path="url(#bar)"><rect x="16" y="187" width="204" height="9" fill="#c2a4ff"/>
+<rect x="220" y="187" width="68" height="9" fill="#81e1d7"/>
+<rect x="288" y="187" width="68" height="9" fill="#f0be79"/>
+<rect x="356" y="187" width="68" height="9" fill="#8db7ff"/></g>
+    <circle cx="20" cy="217" r="4" fill="#c2a4ff"/>
+  <text x="31" y="222" fill="#dfd3ed" font-size="16">Python · 3</text>
+<circle cx="226" cy="217" r="4" fill="#81e1d7"/>
+  <text x="237" y="222" fill="#dfd3ed" font-size="16">HTML · 1</text>
+<circle cx="20" cy="241" r="4" fill="#f0be79"/>
+  <text x="31" y="246" fill="#dfd3ed" font-size="16">JavaScript · 1</text>
+<circle cx="226" cy="241" r="4" fill="#8db7ff"/>
+  <text x="237" y="246" fill="#dfd3ed" font-size="16">TypeScript · 1</text>
+  </g>
+</svg>

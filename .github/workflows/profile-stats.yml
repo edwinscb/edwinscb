@@ -27,7 +27,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Publish changed stats
         run: |
-          git add -- assets/github-stats.svg
+          git add -- assets/github-stats.svg assets/github-stats-compact.svg
           if git diff --cached --quiet; then
             echo "The chart is up to date."
             exit 0

@@ -80,3 +80,51 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="235" vi
 
 await writeFile(new URL("../assets/github-stats.svg", import.meta.url), svg);
 console.log(summary + ". " + languageBreakdown);
+
+const compactMetrics = [
+  [repos.length, "Repositorios", "públicos"],
+  [active.length, "Proyectos", "activos"],
+  [ranked.length, "Lenguajes", "principales"]
+].map(([count, firstLine, secondLine], index) => {
+  const x = 16 + index * 139;
+  return `<g transform="translate(${x} 54)">
+    <rect width="130" height="92" rx="11" fill="#261c38" stroke="#503b6a"/>
+    <text x="12" y="37" fill="#e5d4ff" font-size="31" font-weight="750">${count}</text>
+    <text x="12" y="62" fill="#dfd3ed" font-size="15">${firstLine}</text>
+    <text x="12" y="81" fill="#dfd3ed" font-size="15">${secondLine}</text>
+  </g>`;
+}).join("\n");
+
+let compactX = 16;
+const compactBars = languages.map(([, count], index) => {
+  const width = 408 * count / totalWithLanguage;
+  const line = `<rect x="${compactX}" y="187" width="${width}" height="9" fill="${colors[index]}"/>`;
+  compactX += width;
+  return line;
+}).join("\n");
+
+const compactLegend = languages.map(([name, count], index) => {
+  const x = 16 + (index % 2) * 206;
+  const y = 222 + Math.floor(index / 2) * 24;
+  const abbreviatedName = name.length > 19 ? name.slice(0, 18) + "…" : name;
+  return `<circle cx="${x + 4}" cy="${y - 5}" r="4" fill="${colors[index]}"/>
+  <text x="${x + 15}" y="${y}" fill="#dfd3ed" font-size="16">${escape(abbreviatedName)} · ${count}</text>`;
+}).join("\n");
+
+const compactSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="440" height="263" viewBox="0 0 440 263" role="img" aria-labelledby="title description">
+  <title id="title">Estadísticas públicas de GitHub</title>
+  <desc id="description">${escape(summary + ". " + languageBreakdown)}</desc>
+  <defs><clipPath id="bar"><rect x="16" y="187" width="408" height="9" rx="4.5"/></clipPath></defs>
+  <rect x=".5" y=".5" width="439" height="262" rx="16" fill="#181220" stroke="#503b6a"/>
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <text x="16" y="36" fill="#fff" font-size="25" font-weight="700">Actividad pública</text>
+    ${compactMetrics}
+    <text x="16" y="173" fill="#e9dafa" font-size="17" font-weight="650">Lenguaje principal por proyecto</text>
+    <rect x="16" y="187" width="408" height="9" rx="4.5" fill="#3a2e48"/>
+    <g clip-path="url(#bar)">${compactBars}</g>
+    ${compactLegend}
+  </g>
+</svg>
+`;
+
+await writeFile(new URL("../assets/github-stats-compact.svg", import.meta.url), compactSvg);

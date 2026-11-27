@@ -20,14 +20,15 @@ Desarrollo aplicaciones empresariales en **Sumimas** con .NET, C#, React y SQL S
 
 ## Proyectos seleccionados
 
-| Proyecto | Qué muestra | Enlaces |
-| --- | --- | --- |
-| **VolleyIA** | Detección y seguimiento del balón en video con React, FastAPI, YOLO y OpenCV. | [Ver comparación](https://volleyball-tracking.vercel.app/#demo) |
-| **OCR de recibos** | Extracción de texto con una interfaz React y TypeScript y una API FastAPI con Tesseract. | [Demo](https://ocr-edwincastro.vercel.app/) · [Código](https://github.com/edwinscb/ocr_receipt) |
-| **RagProductBot** | Prototipo backend de consulta sobre documentos con Python, FAISS y Docker. | [Código](https://github.com/edwinscb/RagProductBot) |
+- **VolleyIA** · Detección y seguimiento del balón en video con React, FastAPI, YOLO y OpenCV. [Ver comparación](https://volleyball-tracking.vercel.app/#demo)
+- **OCR de recibos** · Extracción de texto con React, TypeScript, FastAPI y Tesseract. [Demo](https://ocr-edwincastro.vercel.app/) · [Código](https://github.com/edwinscb/ocr_receipt)
+- **RagProductBot** · Prototipo backend de consulta sobre documentos con Python, FAISS y Docker. [Código](https://github.com/edwinscb/RagProductBot)
 
 ## Estadísticas de GitHub
 
-[![Estadísticas de los repositorios públicos de edwinscb y distribución por lenguaje principal](./assets/github-stats.svg)](https://github.com/edwinscb?tab=repositories)
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/edwinscb/edwinscb/main/assets/github-stats-compact.svg">
+  <img src="./assets/github-stats.svg" alt="Estadísticas de los repositorios públicos de edwinscb y distribución por lenguaje principal">
+</picture>
 
 El gráfico cuenta un lenguaje principal por proyecto público activo. Los datos se actualizan semanalmente con GitHub Actions.
